@@ -1,0 +1,7 @@
+A RUA DAS CASAS NOVAS - Ep. 1 (serie3d)
+1. Suba serie3d.zip para o Google Drive (raiz do Meu Drive ou pasta serie3d) e abra render_colab.ipynb no Colab.
+2. Ambiente de execucao > Alterar o tipo de ambiente de execucao > T4 GPU. Rode as celulas 1 a 9, na ordem.
+3. Colab hoje usa Python 3.13 (bpy = Blender 5.x): a celula 4b monta a cena sem renderizar so para conferir a versao antes do render longo.
+4. A celula 6 mostra a folha de contato (1 frame por plano, 35%) e decide o STEP sozinho; a 7 renderiza (retoma de onde parou, barra + ETA) e grava saida/episodio.mp4; a 8 copia p/ o Drive e baixa.
+5. Conferir sem renderizar: python engine/auditoria.py episodios/ep01 (tabela OK/FALHA por plano) e python engine/valida_notebook.py.
+6. Legenda do post pronta em episodios/ep01/saida/legenda.txt.

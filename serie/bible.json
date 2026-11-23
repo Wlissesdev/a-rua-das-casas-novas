@@ -1,0 +1,82 @@
+{
+  "titulo": "A Rua das Casas Novas",
+  "premissa": "Toda manha a rua do Tito amanhece com uma casa nova e ninguem sabe quem constroi. O segredo: uma tartaruga gigante carrega um jardim e uma obra nas costas e constroi as casas de madrugada, com a ajuda de pequenos operarios de capacete. Tito descobre a verdade e precisa decidir como ajudar a cidade.",
+  "estilo": "bonecos blocky estilo Roblox, render premium (luz de sol suave, sombras, cenario detalhado), cores saturadas, cortes cinematicos a cada 2-4 s, vertical 1080x1920 a 30 fps",
+  "personagens": [
+    {
+      "nome": "Tito",
+      "aparencia": "menino curioso, bone, oculos, camisa vermelha",
+      "papel": "protagonista",
+      "tracos": [
+        "curioso",
+        "corajoso",
+        "observador",
+        "nao dorme para descobrir a verdade"
+      ]
+    },
+    {
+      "nome": "Dona Cida",
+      "aparencia": "senhora, cabelo branco armado (coque), colar azul, blusa lilas",
+      "papel": "vizinha curiosa"
+    },
+    {
+      "nome": "Prefeito",
+      "aparencia": "homem de terno escuro e gravata, bigode",
+      "papel": "autoridade que nega o misterio"
+    },
+    {
+      "nome": "Tartaruga gigante",
+      "aparencia": "do tamanho de um predio, casco verde, jardim inteiro nas costas, olhos grandes e gentis",
+      "papel": "construtora secreta das casas; pede ajuda a Tito"
+    },
+    {
+      "nome": "Operarios de capacete",
+      "aparencia": "pequenos bonecos com capacete amarelo",
+      "papel": "constroem as casas sobre o casco da tartaruga"
+    }
+  ],
+  "locais": [
+    {
+      "nome": "A Rua das Casas Novas",
+      "descricao": "rua residencial de casas coloridas, postes de luz, arvores e o relogio da praca"
+    },
+    {
+      "nome": "Casa da porta vermelha",
+      "descricao": "a casa mais nova da rua: porta vermelha, janela acesa la em cima que apaga quando alguem se aproxima"
+    },
+    {
+      "nome": "Jardim nas costas da tartaruga",
+      "descricao": "jardim completo sobre o casco, com uma casinha e a obra em andamento"
+    }
+  ],
+  "regras_do_mundo": [
+    "Toda manha aparece uma casa nova na rua; ninguem ve quem constroi e ninguem sabe quando.",
+    "As casas novas vem vazias: sem moradores, sem moveis, sem luz - so uma janela acesa no alto que apaga quando alguem se aproxima.",
+    "A tartaruga gigante constroi as casas durante a madrugada; seu passo faz o chao tremer e as luzes dos postes piscarem.",
+    "A tartaruga so se mostra a quem esta acordado de madrugada.",
+    "No fim de cada episodio o Tito enfrenta uma escolha A/B e a decisao fica com o publico (comentarios)."
+  ],
+  "episodios": [
+    {
+      "id": "ep01",
+      "titulo": "A casa da porta vermelha",
+      "resumo": "Tito nota que as casas novas amanhecem vazias e resolve passar a noite acordado. Escondido atras da arvore da esquina, ve a tartaruga gigante que constroi as casas com seus operarios. A tartaruga abaixa a cabeca e pede ajuda: a cidade inteira esta em perigo. A rua comeca a afundar e a casa da porta vermelha brilha, se abre sozinha e chama o nome de Tito.",
+      "tags": [
+        "narracao ElevenLabs",
+        "legenda palavra-a-palavra",
+        "votacao A/B"
+      ],
+      "escolha": {
+        "A": "Entrar na casa da porta vermelha",
+        "B": "Acordar a cidade inteira"
+      },
+      "duracao_s": 101.96,
+      "frames": 3089,
+      "fps": 30,
+      "planos": 38,
+      "formato": "1080x1920 vertical, Cycles, legendas palavra-a-palavra, votacao A/B no fim",
+      "status": "cena finalizada; auditoria estatica OK; render final pendente no Colab (T4)",
+      "gancho_ep02": "Se A: Tito entra na casa da porta vermelha e encontra a oficina da tartaruga por dentro. Se B: Tito acorda a cidade e a tartaruga precisa se esconder. A tartaruga e os operarios voltam; a rua continua afundando."
+    }
+  ]
+}

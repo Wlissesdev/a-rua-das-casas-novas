@@ -1,0 +1,15 @@
+# Ambiente Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Saídas de render (frames intermediários)
+episodios/*/render/
+episodios/*/frames/
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
