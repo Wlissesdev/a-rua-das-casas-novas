@@ -12,12 +12,19 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 FPS = 30
 
-def sh(cmd): return subprocess.run(cmd, shell=True, capture_output=True, text=True)
+def sh(cmd): return subprocess.run(cmd, capture_output=True, text=True, check=True)
 
 # ---------------------------------------------------------------- audio
 def load_audio(path):
-    dur = float(sh(f'ffprobe -v error -show_entries format=duration -of csv=p=0 "{path}"').stdout.strip())
-    raw = subprocess.run(f'ffmpeg -v error -i "{path}" -ac 1 -ar 16000 -f s16le -', shell=True, capture_output=True).stdout
+    audio_path = os.fspath(path)
+    dur = float(sh([
+        'ffprobe', '-v', 'error', '-show_entries', 'format=duration',
+        '-of', 'csv=p=0', audio_path
+    ]).stdout.strip())
+    raw = subprocess.run([
+        'ffmpeg', '-v', 'error', '-i', audio_path,
+        '-ac', '1', '-ar', '16000', '-f', 's16le', '-'
+    ], capture_output=True, check=True).stdout
     x = np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768
     return dur, x
 
