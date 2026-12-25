@@ -1,0 +1,23 @@
+name: A Rua 3D pipeline checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m compileall -q engine episodios tests
+      - run: python engine/valida_notebook.py render_colab.ipynb
+      - run: python -m unittest discover -s tests -v
