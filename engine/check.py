@@ -12,6 +12,9 @@ for p in fr[::max(1, len(fr) // 25)]:
     if flag: bad += 1; print(os.path.basename(p), f'media={m:.2f} desvio={sd:.2f}', flag)
 v = os.path.join(ep, 'saida', 'episodio.mp4')
 if os.path.exists(v):
-    o = subprocess.run(f'ffprobe -v error -show_entries stream=width,height,duration -of csv=p=0 "{v}"', shell=True, capture_output=True, text=True).stdout
+    o = subprocess.run([
+        'ffprobe', '-v', 'error', '-show_entries', 'stream=width,height,duration',
+        '-of', 'csv=p=0', str(v)
+    ], capture_output=True, text=True, check=True).stdout
     print('mp4:', o.strip().replace('\n', ' | '))
 print('PROBLEMAS:', bad)
