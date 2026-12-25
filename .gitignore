@@ -13,3 +13,21 @@ episodios/*/frames/
 # Sistema
 .DS_Store
 Thumbs.db
+
+# Secrets and local cloud credentials
+.env
+.env.*
+!.env.example
+.modal.toml
+.secrets/
+credentials/
+credentials.json
+*.pem
+*.key
+
+# Rendered media and temporary render assets
+*.blend1
+*.mp4
+*.mp3
+*.wav
+*.flac
